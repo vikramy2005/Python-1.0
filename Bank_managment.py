@@ -70,3 +70,7 @@ check = int(input("Tell your response: "))
 
 if check == 1:
     user.createaccount()
+
+
+
+print("Thank you for using our services!")
